@@ -1,5 +1,7 @@
 <!-- Markdownlint-disable MD024 -->
 
+<!-- markdown-link-check-disable -->
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
@@ -8,6 +10,90 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [1.12.12] - 2026-12-04
+
+### Changed
+
+- Updated the GitHub workflows for linter and update jobs to use the latest version of the shared electrocucaracha/gh-workflows repository, specifically v14.1.6, to incorporate recent improvements and security updates. [37cb2f35](https://github.com/electrocucaracha/gh-updater/commit/37cb2f35c10c7eb5390af18303453f68c3cde571)
+
+## [1.12.11] - 2026-12-04
+
+### Changed
+
+- Simplified the build process by enabling direct formatting with textlint and prettier without pre-install steps. [f697fef8](https://github.com/electrocucaracha/gh-updater/commit/f697fef8479cc7bb976f538b1d81d75b034da3a6)
+
+## [1.12.10] - 2026-12-04
+
+### Changed
+
+- Updated the project to use the official pre-commit hook for markdownlint, simplifying maintenance and ensuring easier version upgrades. [e504a9cc](https://github.com/electrocucaracha/gh-updater/commit/e504a9ccf130b43cd16286927868d62cfab455f4)
+
+## [1.12.9] - 2026-12-04
+
+### Changed
+
+- Updated various dependencies to their latest available versions, including uv, cachetools, and coverage. [342557c1](https://github.com/electrocucaracha/gh-updater/commit/342557c17f09460ef554eb4bf8146d41e2eded95)
+
+## [1.12.8] - 2026-11-27
+
+### Changed
+
+- Upgraded the `uv` and `coverage` dependencies to version 10.4.0 and 7.17.5 respectively. [a5149411](https://github.com/electrocucaracha/gh-updater/commit/a514941192386d7d137c9981a58e75cc1808da46)
+
+## [1.12.7] - 2026-11-27
+
+### Changed
+
+- Updated several dependencies to use newer versions of uv and coverage, with the uv version updated from 10.3.3 to 10.4.0 and the coverage version updated from 7.17.3 to 7.17.5. [757e1d65](https://github.com/electrocucaracha/gh-updater/commit/757e1d65c69ce16b0dcc7ad49634156aa3f0bae3)
+
+## [1.12.6] - 2026-11-20
+
+### Changed
+
+- Upgraded the versions of several dependencies, including actions/setup-go, cachetools, exceptiongroup, and librt, to their latest available versions, which are v7.1.0, v7.3.3, v1.3.2, and v0.17.0 respectively, and this may require migration steps to ensure compatibility. [a9ae03a3](https://github.com/electrocucaracha/gh-updater/commit/a9ae03a346cf038a1df313a0a5c3b0d2c1c4b4bd)
+
+## [1.12.5] - 2026-11-20
+
+### Changed
+
+- Updated various dependencies and workflows to new versions, including the `actions/setup-go` action to version 7.1.0 and the `electrocucaracha/gh-workflows` repository to version 14.1.1, as well as the `cachetools` and `exceptiongroup` packages to versions 7.3.3 and 1.3.2 respectively. [ebc37abe](https://github.com/electrocucaracha/gh-updater/commit/ebc37abe4cff7c5780aa6ad8060c6cb8e40a0b9c)
+
+## [1.12.4] - 2026-11-13
+
+### Changed
+
+- Updated the dependencies to use the latest versions of the `cachetools` and `coverage` packages, which may require migration steps to ensure compatibility. [b3faa5e0](https://github.com/electrocucaracha/gh-updater/commit/b3faa5e08a61fdbd60a3e0457c50af04999339d0)
+
+## [1.12.3] - 2026-11-13
+
+### Changed
+
+- Updated the project's dependencies to use the latest versions of 'cachetools' (7.3.1) and 'coverage' (7.17.3), potentially requiring users to update their project configuration. [aee8460d](https://github.com/electrocucaracha/gh-updater/commit/aee8460d099f5830b0e5a8943f20fe5c694ce575)
+
+## [1.12.2] - 2026-11-06
+
+### Changed
+
+- Updated dependencies in versions files to use newer versions of the linter workflow and update workflow, now requiring version 13.3.1 of the workflows and version 20.14.1 of the ai-prepare-commit-msg hook. [a42dae92](https://github.com/electrocucaracha/gh-updater/commit/a42dae920850d6587897076613f9252c92160c15)
+
+## [1.12.1] - 2026-11-07
+
+### Changed
+
+- Updated dependent workflows and packages to the latest available versions, affecting the linter and update workflows which now use version 13.3.1 of the electrocucaracha/gh-workflows repository, and the ai-prepare-commit-msg hook which now uses version 20.14.1. [cebb84d9](https://github.com/electrocucaracha/gh-updater/commit/cebb84d90596b861e02b9b291080e8d3520e6314)
+
+## [1.12.0] - 2026-11-06
+
+### Added
+
+- Enabled control over lockfiles and dependencies in different environments by preventing accidental commits of generated or system-specific package*.json files, including package-lock.json. [37f60de8](https://github.com/electrocucaracha/gh-updater/commit/37f60de87101a9d705707ed0122ec455d29ee2ee)
+
+## [1.11.0] - 2026-11-06
+
+### Added
+
+- Repository organization was optimized to prevent tracking of large dependencies and build artifacts, and configuration files now adhere to POSIX conventions, improving compatibility with tools. [664ba430](https://github.com/electrocucaracha/gh-updater/commit/664ba430fef5fb7c374b0cf0578ac02993b4012e)
 
 ## [1.10.0] - 2026-11-06
 
