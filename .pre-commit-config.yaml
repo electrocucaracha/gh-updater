@@ -25,7 +25,7 @@ repos:
         types: [json]
         require_serial: true
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1-1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
         args: ["-x"]
@@ -55,7 +55,7 @@ repos:
       - id: codespell
         exclude: ^uv\.lock$
   - repo: https://github.com/electrocucaracha/ai-prepare-commit-msg
-    rev: v20.18.1
+    rev: v20.19.4
     hooks:
       - id: ai-prepare-commit
         stages:
